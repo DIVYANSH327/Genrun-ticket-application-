@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "xyz.caffeine.genrun_tickets_y2z.twa",
+        "sha256_cert_fingerprints": ["6A:9C:02:14:F2:7C:D5:40:79:B5:31:AD:D5:06:D5:5B:E2:E7:45:D3:E7:B1:2A:F3:65:68:B7:DB:27:0F:0D:9E"]
+      }
+    }]
